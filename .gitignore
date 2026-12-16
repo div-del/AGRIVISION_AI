@@ -1,0 +1,25 @@
+# Python & environment
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cached / redundant model artifacts
+models/hf_cache/
+models/lora_model.zip
+
+# Training datasets, docs, and duplicate checkpoints (not needed by app.py)
+AgriVision_MPW_2026-27/pest/
+AgriVision_MPW_2026-27/Ppts/
+AgriVision_MPW_2026-27/Reports/
+AgriVision_MPW_2026-27/research papers/
+AgriVision_MPW_2026-27/resultssss/work/pest_outputs/
+AgriVision_MPW_2026-27/resultssss/work/pest_yolo/
+AgriVision_MPW_2026-27/resultssss/work/runs/rtdetr_pest/weights/
